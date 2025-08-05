@@ -1,0 +1,15 @@
+name: LightEnchantments
+version: '${project.version}'
+main: org.novasparkle.lightenchantments.LightEnchantments
+api-version: '1.16'
+author: NovaSparkle
+depend:
+  - LunaSpring
+commands:
+  le:
+    aliases:
+      - lightenchantments
+
+permissions:
+  le.reload:
+    default: op
